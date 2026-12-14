@@ -7,3 +7,5 @@ $48,250 by next Friday — spot BTC is basing near $47.5k after a -25% month; th
 ![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/gaomeng1997/bitcoin-next-friday/reward.svg)
 
 Bounty: https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c
+
+[Enter this bounty on make.fun](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
